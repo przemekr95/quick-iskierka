@@ -19,7 +19,8 @@
       },
       {
         "id": "kadeci",
-        "name": "Kadeci"
+        "name": "Kadeci",
+        "photo": "/images/players/kadeci.jpg"
       },
       {
         "id": "juniorzy",
@@ -193,6 +194,7 @@
       {
         "name": "Patryk Ligęza",
         "position": "Środkowy",
+        "photo": "/images/players/patryk-ligeza.jpeg",
         "categories": [
           "mlodzicy",
           "kadeci"
@@ -244,6 +246,7 @@
       {
         "name": "Szymon Mleczko",
         "position": "Libero",
+        "photo": "/images/players/szymon-mleczko.jpeg",
         "categories": [
           "mlodzicy",
           "kadeci",
@@ -296,6 +299,7 @@
       {
         "name": "Norbert Sarkowicz",
         "position": "Środkowy",
+        "photo": "/images/players/norbert-sarkowicz.jpeg",
         "categories": [
           "kadeci",
           "juniorzy"
@@ -394,6 +398,7 @@
       {
         "name": "Emil Ziobro",
         "position": "Atakujący",
+        "photo": "/images/players/emil-ziobro.jpeg",
         "categories": [
           "kadeci",
           "juniorzy",
